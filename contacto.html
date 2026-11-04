@@ -279,6 +279,7 @@
           msg.style.border = '1px solid var(--color-credential-border)';
           msg.textContent = '¡Mensaje recibido! Te responderé en menos de 48 horas.';
           form.reset();
+          document.dispatchEvent(new CustomEvent('formulario:enviado'));
         } else {
           throw new Error('Error en el envío');
         }

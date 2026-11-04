@@ -3048,14 +3048,14 @@ img.lazy.loaded { opacity: 1; }
 picture { display: contents; }
 
 /* Logo: WebP ligero; más grande en ordenador */
-.nav__logo-img { height: 42px; width: auto; }
+.nav__logo-img { height: 48px; width: auto; }
 @media (min-width: 1024px) {
-  .nav__logo-img { height: 60px; }
+  .nav__logo-img { height: 56px; }
 }
 
 /* H1 de la portada en ordenador: 3–4 líneas */
 @media (min-width: 1024px) {
-  #hero-heading { font-size: clamp(2.2rem, 3vw, 2.9rem); line-height: 1.2; }
+  #hero-heading { font-size: clamp(2.25rem, 3vw, 2.5rem); line-height: 1.2; }
 }
 
 /* Contraste (Lighthouse, borrador nov 2026) */
@@ -3238,3 +3238,23 @@ picture { display: contents; }
 
 /* Cómo trabajo: segunda línea del subtítulo */
 .section-header .como__subtitle--1 { margin-bottom: 0.75rem; }
+
+/* Zonas táctiles en móvil: mínimo 44 px de alto */
+@media (max-width: 768px) {
+  .sobre__link-more {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    padding-bottom: 0;
+    border-bottom: 0;
+    text-decoration: underline;
+    text-decoration-color: var(--color-azul-medio);
+    text-underline-offset: 4px;
+  }
+  .contacto-page a[href^="mailto:"],
+  .contacto-page a[href^="https://wa.me"] {
+    min-height: 44px;
+  }
+}

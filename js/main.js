@@ -278,4 +278,48 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 
+  /* ------------------------------------------
+     MEDICIÓN (Google Analytics 4)
+     Solo se envía si la persona aceptó las cookies y GA está cargado
+     (window.__gaLoaded lo marca loadGA). Si no, no hace nada.
+  ------------------------------------------ */
+  function gaEvento(nombre, params) {
+    try {
+      if (window.__gaLoaded && typeof window.gtag === 'function') {
+        window.gtag('event', nombre, params);
+      }
+    } catch (err) { /* la medición nunca debe romper la web */ }
+  }
+
+  function ubicacionDelEnlace(el) {
+    if (el.closest('nav')) return 'menú';
+    if (el.closest('footer')) return 'pie';
+    if (el.closest('.cta-final')) return 'cierre';
+    if (el.closest('.sv-card')) return 'tarjeta';
+    if (el.closest('.hero, .servicios-page__hero')) return 'hero';
+    if (el.closest('.servicios__cta-comun')) return 'servicios';
+    if (el.closest('.contact-aside, .contact-aside__box')) return 'contacto';
+    if (el.closest('.sm-inline-cta')) return 'texto';
+    return 'otro';
+  }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var pagina = location.pathname;
+    if (href.indexOf('calendly.com') !== -1) {
+      gaEvento('reservar_valoracion', { pagina: pagina, ubicacion: ubicacionDelEnlace(a) });
+    } else if (href.indexOf('wa.me') !== -1 || href.indexOf('whatsapp.com') !== -1) {
+      gaEvento('contacto_whatsapp', { pagina: pagina });
+    } else if (href.indexOf('mailto:') === 0) {
+      gaEvento('contacto_email', { pagina: pagina });
+    }
+  });
+
+  // /contacto lanza este evento cuando Formspree responde OK
+  document.addEventListener('formulario:enviado', function () {
+    gaEvento('formulario_enviado', { pagina: location.pathname });
+  });
+
 });
