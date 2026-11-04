@@ -3219,3 +3219,19 @@ picture { display: contents; }
   .lp-pasos li { padding: 1.1rem 1.1rem; }
   .servicios-index { padding-top: 2rem; }
 }
+
+/* Landings: foto de Ana tras el bloque de reconocimiento */
+.lp-foto { background: var(--color-white); padding: 3rem 1.5rem 0; }
+.lp-foto img {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 12px;
+}
+.lp-foto + .lp-section { padding-top: 3rem; }
+@media (max-width: 768px) {
+  .lp-foto { padding: 2rem 1.5rem 0; }
+  .lp-foto + .lp-section { padding-top: 2rem; }
+}
