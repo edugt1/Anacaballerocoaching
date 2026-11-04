@@ -72,12 +72,12 @@ document.addEventListener('DOMContentLoaded', function () {
   /* ------------------------------------------
      TIMELINE — Cómo trabajo (Fases)
      Ordenador: pestañas accesibles (flechas, Inicio/Fin).
-     Móvil (< 768 px): las tres fases apiladas, sin pestañas.
+     Móvil (hasta 768 px): las tres fases apiladas, sin pestañas.
   ------------------------------------------ */
   const fases = Array.prototype.slice.call(document.querySelectorAll('.fase'));
   const faseContents = Array.prototype.slice.call(document.querySelectorAll('.como__active-content'));
   const faseList = document.querySelector('.como__timeline');
-  const mobileFases = window.matchMedia('(max-width: 767.98px)');
+  const mobileFases = window.matchMedia('(max-width: 768px)');
 
   function selectFase(fase, focus) {
     fases.forEach(function (f) {

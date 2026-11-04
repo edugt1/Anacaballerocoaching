@@ -3017,7 +3017,7 @@ img.lazy.loaded { opacity: 1; }
 .fase__label-mobile { display: none; }
 .como__active-content:not(.is-active) { display: none; }
 
-@media (max-width: 767.98px) {
+@media (max-width: 768px) {
   .como__timeline { display: none; }
   .como__active-content,
   .como__active-content:not(.is-active) { display: grid; }
