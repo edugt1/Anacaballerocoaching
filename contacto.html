@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <meta name="theme-color" content="#3E5A6D">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contacto — Ana Caballero | Coach Ejecutiva</title>
   <meta name="description" content="Reserva tu sesión de valoración gratuita de 15 minutos con Ana Caballero, coach ejecutiva. Sin compromiso.">
@@ -17,7 +18,6 @@
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
 
   <!-- Fonts -->
@@ -29,12 +29,21 @@
   <link rel="stylesheet" href="css/styles.css">
 
   <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NQW7HL3DKE"></script>
   <script>
+    /* Google Analytics: solo se carga si se aceptan las cookies analíticas */
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-NQW7HL3DKE');
+    window.loadGA = function () {
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-NQW7HL3DKE';
+      document.head.appendChild(s);
+      gtag('js', new Date());
+      gtag('config', 'G-NQW7HL3DKE');
+    };
+    if (document.cookie.indexOf('cookie_consent=all') !== -1) { window.loadGA(); }
   </script>
 
   <script type="application/ld+json">
@@ -63,7 +72,7 @@
         <li><a href="/servicios">Servicios</a></li>
         <li><a href="/sobre-mi">Sobre mí</a></li>
         <li><a href="/#faq">FAQ</a></li>
-        <li><a href="/contacto" class="nav__cta" aria-current="page">Reservar sesión</a></li>
+        <li><a href="https://calendly.com/anacaballerolaportacoach/15min" class="nav__cta" target="_blank" rel="noopener noreferrer">Reservar sesión</a></li>
       </ul>
     </div>
   </nav>
@@ -77,10 +86,16 @@
           <span class="eyebrow">Contacto</span>
           <h1>Hablemos</h1>
           <p class="subtitle">
-            Si tienes alguna duda o quieres más información, escríbeme.
+            Reserva una valoración gratuita de 15 minutos o escríbeme si tienes alguna duda.
           </p>
 
-          <form class="contact-form" id="contactForm" method="POST" action="https://formspree.io/f/mqegqleq" novalidate>
+          <div class="contact-aside__box contacto-reservar" id="reservar">
+            <h2 class="contacto-reservar__titulo">Sesión de valoración gratuita (15')</h2>
+            <p>¿No sabes si esto es para ti? Reserva una llamada gratuita en mi calendario y lo vemos juntos.</p>
+            <a href="https://calendly.com/anacaballerolaportacoach/15min" class="btn btn--primary btn--lg" target="_blank" rel="noopener noreferrer">Reservar en el calendario</a>
+            <p class="contacto-reservar__alt">¿Prefieres escribirme? Usa el formulario de abajo.</p>
+          </div>
+          <form class="contact-form" id="contactForm" method="POST" action="https://formspree.io/f/mqegqleq">
 
             <div class="form-group">
               <label for="nombre">Nombre <span aria-label="obligatorio" style="color:var(--color-azul-medio)">*</span></label>
@@ -138,13 +153,6 @@
 
         <!-- Aside -->
         <div class="contact-aside">
-          <div class="contact-aside__box">
-            <h3>Sesión de valoración gratuita</h3>
-            <p>¿No sabes si esto es para ti? Reserva una llamada gratuita y lo vemos juntos.</p>
-            <a href="https://calendly.com/anacaballerolaportacoach/15min" target="_blank" rel="noopener noreferrer" class="btn btn--primary" style="width:100%; justify-content:center;">
-              Reservar sesión de valoración (15')
-            </a>
-          </div>
 
           <div class="contact-aside__box">
             <h3>¿Qué esperar?</h3>
@@ -163,7 +171,7 @@
               </li>
               <li class="contact-aside__item">
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span style="font-size:0.875rem; color:#555;">Todo online, a tu hora</span>
+                <span style="font-size:0.875rem; color:#555;">Online, o presencial en Madrid</span>
               </li>
             </ul>
           </div>
@@ -222,6 +230,7 @@
       <nav class="footer__bottom-links" aria-label="Enlaces legales">
         <a href="/privacidad">Política de privacidad</a>
         <a href="/aviso-legal">Aviso legal</a>
+        <a href="#" data-cookie-settings>Configurar cookies</a>
       </nav>
     </div>
   </footer>

@@ -2,12 +2,12 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <meta name="theme-color" content="#3E5A6D">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Página no encontrada — Ana Caballero Coach Ejecutiva</title>
   <meta name="robots" content="noindex, follow">
 
   <!-- Favicon -->
-  <link rel="icon" href="img/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
 
@@ -20,12 +20,21 @@
   <link rel="stylesheet" href="css/styles.css">
 
   <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NQW7HL3DKE"></script>
   <script>
+    /* Google Analytics: solo se carga si se aceptan las cookies analíticas */
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-NQW7HL3DKE');
+    window.loadGA = function () {
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-NQW7HL3DKE';
+      document.head.appendChild(s);
+      gtag('js', new Date());
+      gtag('config', 'G-NQW7HL3DKE');
+    };
+    if (document.cookie.indexOf('cookie_consent=all') !== -1) { window.loadGA(); }
   </script>
 
   <style>

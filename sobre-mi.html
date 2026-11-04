@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <meta name="theme-color" content="#3E5A6D">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sobre mí — Ana Caballero, Coach Ejecutiva</title>
   <meta name="description" content="Conoce la historia, la formación y el enfoque de Ana Caballero, coach ejecutiva con más de 15 años en empresas internacionales.">
@@ -24,7 +25,6 @@
   <meta name="twitter:image" content="https://anacaballerocoach.com/img/ana-sobre-mi.jpg">
 
   <!-- Favicon -->
-  <link rel="icon" href="img/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
   <link rel="icon" type="image/png" sizes="512x512" href="img/favicon-512.png">
@@ -39,12 +39,21 @@
   <link rel="stylesheet" href="css/styles.css">
 
   <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NQW7HL3DKE"></script>
   <script>
+    /* Google Analytics: solo se carga si se aceptan las cookies analíticas */
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-NQW7HL3DKE');
+    window.loadGA = function () {
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-NQW7HL3DKE';
+      document.head.appendChild(s);
+      gtag('js', new Date());
+      gtag('config', 'G-NQW7HL3DKE');
+    };
+    if (document.cookie.indexOf('cookie_consent=all') !== -1) { window.loadGA(); }
   </script>
 
   <!-- Schema JSON-LD -->
@@ -52,7 +61,7 @@
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "name": "Ana Caballero",
+    "name": "Ana Caballero Laporta",
     "jobTitle": "Coach Ejecutiva",
     "description": "Coach ejecutiva con más de 15 años en empresas internacionales. Especializada en crecimiento profesional y consolidación de liderazgo para mandos intermedios y líderes recién promocionados.",
     "url": "https://anacaballerocoach.com/sobre-mi",
@@ -63,8 +72,8 @@
       {"@type": "EducationalOrganization", "name": "ESIC"}
     ],
     "sameAs": [
-      "https://linkedin.com/in/ana-caballero-laporta",
-      "https://instagram.com/anacaballero.coach"
+      "https://www.linkedin.com/in/ana-caballero-laporta/",
+      "https://www.instagram.com/anacaballero.coach/"
     ]
   }
   </script>
@@ -90,7 +99,7 @@
         <li><a href="/servicios">Servicios</a></li>
         <li><a href="/sobre-mi" aria-current="page">Sobre mí</a></li>
         <li><a href="/#faq">FAQ</a></li>
-        <li><a href="/contacto" class="nav__cta">Reservar sesión</a></li>
+        <li><a href="https://calendly.com/anacaballerolaportacoach/15min" class="nav__cta" target="_blank" rel="noopener noreferrer">Reservar sesión</a></li>
       </ul>
     </div>
   </nav>
@@ -117,7 +126,7 @@
         <div class="sm-hero__content">
           <span class="eyebrow">SOBRE MÍ</span>
           <h1>De la experiencia ejecutiva al coaching</h1>
-          <p class="sm-intro">Coach ejecutiva con más de 15 años en empresas internacionales. En esta página cuento quién soy, cómo llegué al coaching y a quién acompaño.</p>
+          <p class="sm-intro">Soy Ana Caballero Laporta, coach ejecutiva con más de 15 años en empresas internacionales. En esta página cuento quién soy, cómo llegué al coaching y a quién acompaño.</p>
 
           <div class="sm-stats">
             <div class="sm-stat">
@@ -180,6 +189,8 @@
           <p>También creé 2 startups. Las dos cerraron. Fue una de las experiencias que más me enseñaron sobre liderazgo, resiliencia y lo que significa tomar decisiones con incertidumbre real.</p>
 
           <p>Aprendí que el crecimiento profesional rara vez es lineal y casi nunca cómodo. Y que casi siempre empieza en el mismo sitio: cuando decides dejar de operar en automático y empiezas a elegir desde lo que realmente quieres.</p>
+
+          <p class="sm-inline-cta"><a href="https://calendly.com/anacaballerolaportacoach/15min" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Reserva tu valoración gratuita (15')</a></p>
         </div>
 
       </div>
@@ -342,6 +353,7 @@
       <nav class="footer__bottom-links" aria-label="Enlaces legales">
         <a href="/privacidad">Política de privacidad</a>
         <a href="/aviso-legal">Aviso legal</a>
+        <a href="#" data-cookie-settings>Configurar cookies</a>
       </nav>
     </div>
   </footer>

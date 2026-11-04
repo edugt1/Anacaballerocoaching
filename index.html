@@ -2,16 +2,17 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <meta name="theme-color" content="#3E5A6D">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ana Caballero | Coach Ejecutiva para Líderes y Profesionales en Crecimiento</title>
-  <meta name="description" content="Coaching ejecutivo para mid-managers y líderes. Claridad, criterio y visión estratégica. +15 años en empresas internacionales.">
+  <title>Ana Caballero Laporta | Coach ejecutiva y de equipos | Madrid y online</title>
+  <meta name="description" content="Coach ejecutiva y de equipos en Madrid y online. Acompaño a mandos intermedios, a líderes que aprendieron solos y a profesionales cuya carrera se ha parado.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://anacaballerocoach.com/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Ana Caballero | Coach Ejecutiva para Líderes y Profesionales en Crecimiento">
-  <meta property="og:description" content="Coaching ejecutivo para mid-managers y líderes. Claridad, criterio y visión estratégica. +15 años en empresas internacionales.">
+  <meta property="og:title" content="Ana Caballero Laporta | Coach ejecutiva y de equipos | Madrid y online">
+  <meta property="og:description" content="Coach ejecutiva y de equipos en Madrid y online. Acompaño a mandos intermedios, a líderes que aprendieron solos y a profesionales cuya carrera se ha parado.">
   <meta property="og:url" content="https://anacaballerocoach.com/">
   <meta property="og:image" content="https://anacaballerocoach.com/img/ana-sobre-mi.jpg">
   <meta property="og:locale" content="es_ES">
@@ -19,12 +20,11 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Ana Caballero | Coach Ejecutiva">
-  <meta name="twitter:description" content="Coaching ejecutivo para mid-managers y líderes. +15 años en empresas internacionales.">
+  <meta name="twitter:title" content="Ana Caballero Laporta | Coach ejecutiva y de equipos">
+  <meta name="twitter:description" content="Coach ejecutiva y de equipos en Madrid y online. Acompaño a mandos intermedios, a líderes que aprendieron solos y a profesionales cuya carrera se ha parado.">
   <meta name="twitter:image" content="https://anacaballerocoach.com/img/ana-sobre-mi.jpg">
 
   <!-- Favicon -->
-  <link rel="icon" href="img/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
   <link rel="icon" type="image/png" sizes="512x512" href="img/favicon-512.png">
@@ -39,12 +39,21 @@
   <link rel="stylesheet" href="css/styles.css">
 
   <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NQW7HL3DKE"></script>
   <script>
+    /* Google Analytics: solo se carga si se aceptan las cookies analíticas */
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-NQW7HL3DKE');
+    window.loadGA = function () {
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-NQW7HL3DKE';
+      document.head.appendChild(s);
+      gtag('js', new Date());
+      gtag('config', 'G-NQW7HL3DKE');
+    };
+    if (document.cookie.indexOf('cookie_consent=all') !== -1) { window.loadGA(); }
   </script>
 
   <!-- Schemas JSON-LD -->
@@ -52,8 +61,8 @@
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "name": "Ana Caballero",
-    "jobTitle": "Coach Ejecutiva",
+    "name": "Ana Caballero Laporta",
+    "jobTitle": "Coach ejecutiva y de equipos",
     "url": "https://anacaballerocoach.com",
     "sameAs": [
       "https://www.linkedin.com/in/ana-caballero-laporta/",
@@ -72,14 +81,17 @@
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    "name": "Ana Caballero — Coach Ejecutiva",
-    "description": "Coaching ejecutivo para mid-managers y líderes. Claridad, criterio y visión estratégica.",
+    "name": "Ana Caballero Laporta — Coach ejecutiva y de equipos",
+    "description": "Coach ejecutiva y de equipos en Madrid y online. Acompaño a mandos intermedios, a líderes que aprendieron solos y a profesionales cuya carrera se ha parado.",
     "url": "https://anacaballerocoach.com",
     "provider": {
       "@type": "Person",
-      "name": "Ana Caballero"
+      "name": "Ana Caballero Laporta"
     },
-    "areaServed": {"@type": "Country", "name": "España"},
+    "areaServed": [
+      {"@type": "City", "name": "Madrid"},
+      {"@type": "Country", "name": "España"}
+    ],
     "serviceType": "Coaching Ejecutivo"
   }
   </script>
@@ -88,12 +100,7 @@
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "Ana Caballero Coach Ejecutiva",
-    "url": "https://anacaballerocoach.com",
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://anacaballerocoach.com/?s={search_term_string}",
-      "query-input": "required name=search_term_string"
-    }
+    "url": "https://anacaballerocoach.com"
   }
   </script>
   <script type="application/ld+json">
@@ -142,7 +149,7 @@
   ========================================= -->
   <nav class="nav" id="nav" role="navigation" aria-label="Navegación principal">
     <div class="nav__inner">
-      <a href="#hero" class="nav__logo" aria-label="Ana Caballero Coach — inicio">
+      <a href="#home" class="nav__logo" aria-label="Ana Caballero Coach — inicio">
         <img src="img/logo-ana-caballero.png" alt="Ana Caballero — Executive Coach" class="nav__logo-img">
       </a>
 
@@ -155,7 +162,7 @@
         <li><a href="/servicios">Servicios</a></li>
         <li><a href="/sobre-mi">Sobre mí</a></li>
         <li><a href="#faq">FAQ</a></li>
-        <li><a href="/contacto" class="nav__cta">Reservar sesión</a></li>
+        <li><a href="https://calendly.com/anacaballerolaportacoach/15min" class="nav__cta" target="_blank" rel="noopener noreferrer">Reservar sesión</a></li>
       </ul>
     </div>
   </nav>
@@ -170,7 +177,8 @@
 
       <div class="hero__text hero__text--top">
         <span class="eyebrow">Coaching Ejecutivo</span>
-        <h1 id="hero-heading">Impulsa tu crecimiento profesional</h1>
+        <h1 id="hero-heading">Ana Caballero Laporta, coach ejecutiva y de equipos para profesionales y líderes en momentos de cambio</h1>
+        <a href="https://calendly.com/anacaballerolaportacoach/15min" class="btn btn--primary hero__cta-mobile" target="_blank" rel="noopener noreferrer">Reserva tu valoración gratuita (15')</a>
       </div>
 
       <div class="hero__image">
@@ -187,20 +195,13 @@
       </div>
 
       <div class="hero__text hero__text--bot">
-        <p class="mb-2" style="color:#555; font-size:1.05rem;">
-          Coaching ejecutivo para profesionales que quieren crecer en su carrera,
-          asumir mayor responsabilidad o liderar equipos con seguridad y criterio.
+        <p class="mb-2 hero__subtitle">
+          Acompaño a mandos intermedios que reciben presión por arriba y por abajo, a quienes lideran sin que nadie les enseñara cómo y a profesionales que sienten que su carrera se ha parado.
         </p>
 
-        <div class="hero__pills">
-          <span class="hero__pill">Claridad para decidir</span>
-          <span class="hero__pill">Seguridad para liderar</span>
-          <span class="hero__pill">Foco para avanzar con impacto</span>
-        </div>
-
         <div class="hero__cta-group">
-          <a href="/contacto" class="btn btn--primary btn--lg">
-            Reserva tu sesión de valoración (15')
+          <a href="https://calendly.com/anacaballerolaportacoach/15min" class="btn btn--primary btn--lg" target="_blank" rel="noopener noreferrer">
+            Reserva tu valoración gratuita (15')
           </a>
           <span class="hero__microcopy">Sin compromiso · Totalmente gratuita</span>
         </div>
@@ -470,6 +471,7 @@
           <p class="sv-card__frase">Procesos individuales y grupales para acompañar a profesionales en momentos clave.</p>
           <ul class="sv-card__list">
             <li>Coaching ejecutivo para transiciones y consolidación de liderazgo</li>
+            <li>Coaching de equipos</li>
             <li>Talleres y charlas sobre liderazgo, comunicación y desarrollo profesional</li>
             <li>Programas de crecimiento para talento con alto potencial</li>
           </ul>
@@ -481,7 +483,7 @@
 
       <div class="servicios__cta-comun">
         <p>¿No sabes cuál es para ti? Empieza con una valoración gratuita de <span style="white-space:nowrap">15 minutos.</span></p>
-        <a href="/contacto" class="btn btn--outline">Reserva tu sesión de valoración</a>
+        <a href="https://calendly.com/anacaballerolaportacoach/15min" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Reserva tu sesión de valoración</a>
         <p style="font-size:0.78rem; color:#aaa; margin-top:0.5rem; margin-bottom:0;">Sin compromiso · Totalmente gratuita</p>
       </div>
 
@@ -630,7 +632,7 @@
     <div class="cta-final__inner">
       <h2 id="cta-heading">¿Listo/a para dar el siguiente paso?</h2>
       <p>Empieza con una sesión de valoración gratuita de 15 minutos para ver si este proceso encaja contigo.</p>
-      <a href="/contacto" class="btn btn--white btn--lg">
+      <a href="https://calendly.com/anacaballerolaportacoach/15min" class="btn btn--white btn--lg" target="_blank" rel="noopener noreferrer">
         Reserva tu sesión de valoración
       </a>
       <p class="cta-final__microcopy">Sin compromiso · Totalmente gratuita</p>
@@ -664,7 +666,7 @@
       <div class="footer__col">
         <h5>Páginas</h5>
         <ul>
-          <li><a href="#hero">Inicio</a></li>
+          <li><a href="#home">Inicio</a></li>
           <li><a href="#como-trabajo">Cómo trabajo</a></li>
           <li><a href="#servicios">Servicios</a></li>
           <li><a href="/sobre-mi">Sobre mí</a></li>
@@ -698,6 +700,7 @@
       <nav class="footer__bottom-links" aria-label="Enlaces legales">
         <a href="/privacidad">Política de privacidad</a>
         <a href="/aviso-legal">Aviso legal</a>
+        <a href="#" data-cookie-settings>Configurar cookies</a>
       </nav>
     </div>
   </footer>

@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <meta name="theme-color" content="#3E5A6D">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Coaching ejecutivo y talleres de liderazgo para empresas | Ana Caballero</title>
   <meta name="description" content="Programas de coaching ejecutivo y formación para empresas, escuelas de negocio y universidades: acompañamiento a nuevos managers, consolidación de liderazgo y talleres a medida.">
@@ -24,7 +25,6 @@
   <meta name="twitter:image" content="https://anacaballerocoach.com/img/ana-sobre-mi.jpg">
 
   <!-- Favicon -->
-  <link rel="icon" href="img/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
   <link rel="icon" type="image/png" sizes="512x512" href="img/favicon-512.png">
@@ -39,12 +39,21 @@
   <link rel="stylesheet" href="css/styles.css">
 
   <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NQW7HL3DKE"></script>
   <script>
+    /* Google Analytics: solo se carga si se aceptan las cookies analíticas */
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-NQW7HL3DKE');
+    window.loadGA = function () {
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-NQW7HL3DKE';
+      document.head.appendChild(s);
+      gtag('js', new Date());
+      gtag('config', 'G-NQW7HL3DKE');
+    };
+    if (document.cookie.indexOf('cookie_consent=all') !== -1) { window.loadGA(); }
   </script>
 
   <!-- Schema JSON-LD -->
@@ -94,7 +103,7 @@
         <li><a href="/servicios" aria-current="page">Servicios</a></li>
         <li><a href="/sobre-mi">Sobre mí</a></li>
         <li><a href="/#faq">FAQ</a></li>
-        <li><a href="/contacto" class="nav__cta">Reservar sesión</a></li>
+        <li><a href="https://calendly.com/anacaballerolaportacoach/15min" class="nav__cta" target="_blank" rel="noopener noreferrer">Reservar sesión</a></li>
       </ul>
     </div>
   </nav>
@@ -131,6 +140,10 @@
                 <li>Procesos de consolidación de liderazgo para perfiles clave</li>
                 <li>Coaching ejecutivo patrocinado por la empresa</li>
                 <li>Programas de crecimiento profesional para talento con alto potencial</li>
+              </ul>
+              <p class="sp__col-label" style="margin-top:1rem;">Coaching de equipos</p>
+              <ul class="sp__list">
+                <li>Procesos con equipos de trabajo y equipos de dirección</li>
               </ul>
               <p class="sp__col-label" style="margin-top:1rem;">Talleres y formaciones</p>
               <ul class="sp__list">
@@ -205,6 +218,7 @@
       <nav class="footer__bottom-links" aria-label="Enlaces legales">
         <a href="/privacidad">Política de privacidad</a>
         <a href="/aviso-legal">Aviso legal</a>
+        <a href="#" data-cookie-settings>Configurar cookies</a>
       </nav>
     </div>
   </footer>

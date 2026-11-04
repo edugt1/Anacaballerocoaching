@@ -166,6 +166,7 @@ document.addEventListener('DOMContentLoaded', function () {
   if (cookieAccept) {
     cookieAccept.addEventListener('click', function () {
       setCookie('cookie_consent', 'all', 365);
+      if (typeof window.loadGA === 'function') window.loadGA();
       hideBanner();
     });
   }
@@ -173,9 +174,30 @@ document.addEventListener('DOMContentLoaded', function () {
   if (cookieEssential) {
     cookieEssential.addEventListener('click', function () {
       setCookie('cookie_consent', 'essential', 365);
+      // Si antes se habían aceptado, borra las cookies de Google Analytics
+      document.cookie.split(';').forEach(function (c) {
+        var name = c.split('=')[0].trim();
+        if (name === '_ga' || name.indexOf('_ga_') === 0 || name === '_gid') {
+          var host = location.hostname.replace(/^www\./, '');
+          ['', '; domain=' + host, '; domain=.' + host].forEach(function (d) {
+            document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
+          });
+        }
+      });
       hideBanner();
     });
   }
+
+  // «Configurar cookies» en el pie: vuelve a mostrar el aviso
+  document.querySelectorAll('[data-cookie-settings]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      if (!cookieBanner) return;
+      cookieBanner.classList.remove('hidden');
+      void cookieBanner.offsetWidth;
+      cookieBanner.classList.add('visible');
+    });
+  });
 
   /* ------------------------------------------
      LAZY LOADING (fallback for older browsers)

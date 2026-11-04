@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <meta name="theme-color" content="#3E5A6D">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Coaching de carrera para profesionales estancados | Ana Caballero</title>
   <meta name="description" content="Programa de coaching ejecutivo 1:1 para profesionales estancados que no tienen claro su siguiente paso. Claridad estratégica, posicionamiento y plan de acción. 3–5 meses.">
@@ -24,7 +25,6 @@
   <meta name="twitter:image" content="https://anacaballerocoach.com/img/ana-sobre-mi.jpg">
 
   <!-- Favicon -->
-  <link rel="icon" href="img/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
   <link rel="icon" type="image/png" sizes="512x512" href="img/favicon-512.png">
@@ -39,12 +39,21 @@
   <link rel="stylesheet" href="css/styles.css">
 
   <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NQW7HL3DKE"></script>
   <script>
+    /* Google Analytics: solo se carga si se aceptan las cookies analíticas */
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-NQW7HL3DKE');
+    window.loadGA = function () {
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-NQW7HL3DKE';
+      document.head.appendChild(s);
+      gtag('js', new Date());
+      gtag('config', 'G-NQW7HL3DKE');
+    };
+    if (document.cookie.indexOf('cookie_consent=all') !== -1) { window.loadGA(); }
   </script>
 
   <!-- Schema JSON-LD -->
@@ -94,7 +103,7 @@
         <li><a href="/servicios" aria-current="page">Servicios</a></li>
         <li><a href="/sobre-mi">Sobre mí</a></li>
         <li><a href="/#faq">FAQ</a></li>
-        <li><a href="/contacto" class="nav__cta">Reservar sesión</a></li>
+        <li><a href="https://calendly.com/anacaballerolaportacoach/15min" class="nav__cta" target="_blank" rel="noopener noreferrer">Reservar sesión</a></li>
       </ul>
     </div>
   </nav>
@@ -175,7 +184,7 @@
       <div class="cta-final__inner">
         <h2>¿Es este el momento?</h2>
         <p>Empieza con una sesión de valoración gratuita de 15 minutos. Escucho tu situación, te explico el proceso y valoramos juntos si tiene sentido empezar.</p>
-        <a href="/contacto" class="btn btn--white btn--lg">Reserva tu sesión de valoración (15')</a>
+        <a href="https://calendly.com/anacaballerolaportacoach/15min" class="btn btn--white btn--lg" target="_blank" rel="noopener noreferrer">Reserva tu sesión de valoración (15')</a>
         <p class="cta-final__microcopy">Sin compromiso · Totalmente gratuita</p>
       </div>
     </section>
@@ -228,6 +237,7 @@
       <nav class="footer__bottom-links" aria-label="Enlaces legales">
         <a href="/privacidad">Política de privacidad</a>
         <a href="/aviso-legal">Aviso legal</a>
+        <a href="#" data-cookie-settings>Configurar cookies</a>
       </nav>
     </div>
   </footer>

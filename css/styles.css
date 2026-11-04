@@ -231,21 +231,7 @@ p  { font-size: 1rem; line-height: 1.75; }
 .hero__text--bot { grid-area: bottext; align-self: start; }
 .hero__image { grid-area: image; align-self: center; }
 
-.hero__pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6rem;
-  margin: 1.5rem 0 2rem;
-}
-.hero__pill {
-  font-size: 0.8rem;
-  font-weight: 500;
-  padding: 0.35rem 0.85rem;
-  border: 1.5px solid var(--color-azul-medio);
-  color: var(--color-azul-gris);
-  border-radius: 100px;
-  white-space: nowrap;
-}
+.hero__subtitle { color: #5F6B72; font-size: 1.05rem; }
 
 .hero__cta-group { display: flex; flex-direction: column; gap: 0.5rem; align-items: flex-start; }
 .hero__microcopy { font-size: 0.78rem; color: #888; }
@@ -302,8 +288,6 @@ p  { font-size: 1rem; line-height: 1.75; }
   .hero__text--bot { align-self: auto; }
   .hero__text--top { margin-bottom: -0.25rem; }
   .hero h1 { font-size: 2rem; }
-  .hero__pills { justify-content: center; flex-direction: column; align-items: center; }
-  .hero__pill { text-align: center; }
   .hero__cta-group { align-items: center; width: 100%; }
   .hero__cta-group .btn { width: auto; max-width: 90%; justify-content: center; box-sizing: border-box; padding: 0.85rem 2rem; font-size: 0.95rem; }
   .hero__badge {
@@ -2880,4 +2864,98 @@ img.lazy.loaded { opacity: 1; }
   color: #4F6F86;
   max-width: 420px;
   line-height: 1.5;
+}
+
+/* =========================================================
+   AJUSTES MÓVIL — auditoría oct 2026
+   ========================================================= */
+
+/* Botón de reserva bajo el H1: solo en móvil */
+.hero__cta-mobile { display: none; }
+
+/* Contacto: bloque de reserva arriba del formulario */
+.contacto-reservar { margin: 1.5rem 0 2rem; }
+.contacto-reservar__titulo { font-size: 1.15rem; margin-bottom: 0.5rem; }
+.contacto-reservar .btn { width: 100%; justify-content: center; }
+.contacto-reservar__alt { font-size: 0.9rem; color: #5F6B72; margin: 0.9rem 0 0; }
+.sm-inline-cta { margin-top: 1.75rem; }
+
+/* Campos a 16px: evita el zoom automático del iPhone */
+.form-group input,
+.form-group select,
+.form-group textarea { font-size: 16px; }
+
+/* Contraste: grises claros y azul medio usados como texto */
+.hero__microcopy,
+.form-consent,
+.sobre__stat .label { color: #5F6B72; }
+.encaja__col--no h4 { color: #6B6B6B; }
+.cta-final__microcopy { color: var(--color-azul-gris); }
+.eyebrow,
+.tab-btn,
+.tab-btn .tab-num,
+.fase__num { color: var(--color-azul-gris); }
+
+/* Botón de menú con zona táctil de 44px */
+.nav__toggle {
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+@media (max-width: 900px) {
+  .nav__links.open { gap: 0.25rem; }
+  .nav__links.open a:not(.nav__cta) { display: block; padding: 0.75rem 0; }
+  .nav__links.open .nav__cta { margin-top: 0.5rem; text-align: center; }
+}
+
+@media (max-width: 768px) {
+  .hero__cta-mobile {
+    display: inline-flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 1.25rem;
+  }
+
+  /* Ningún botón se corta: el texto pasa a dos líneas si hace falta */
+  .btn {
+    white-space: normal;
+    max-width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  /* Texto pequeño un poco más grande para leer en el móvil */
+  .porque__card p,
+  .fase__list li,
+  .encaja__col li,
+  .contact-aside__box p,
+  .contact-aside__item span,
+  .cookie-banner__text p,
+  .footer__desc { font-size: 0.95rem !important; }
+  .hero__microcopy,
+  .form-consent,
+  .footer__bottom p { font-size: 0.875rem; }
+
+  /* Enlaces del pie con zona táctil cómoda */
+  .footer a { display: inline-block; padding: 0.35rem 0; }
+
+  /* Altura táctil mínima de 44 px */
+  .footer a,
+  .sv-card__cta {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .footer__col a,
+  .footer__bottom-links a { justify-content: flex-start; }
+  .footer__social a { width: 44px; height: 44px; padding: 0; }
+}
+
+/* H1 de portada más largo (nombre + especialidad): tamaño contenido en móvil */
+@media (max-width: 768px) {
+  #hero-heading { font-size: 1.65rem; line-height: 1.25; }
 }

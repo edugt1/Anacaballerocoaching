@@ -75,6 +75,27 @@
   status = 301
 
 [[redirects]]
+  from = "/favicon.ico"
+  to = "/img/favicon-32.png"
+  status = 200
+
+[[redirects]]
   from = "/*"
   to = "/404.html"
   status = 404
+
+# Caché del navegador: imágenes 30 días; CSS y JS 1 día
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
