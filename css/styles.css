@@ -3,6 +3,24 @@
    Versión 1.0 — Marzo 2026
    ============================================ */
 
+/* --- Fuentes alojadas en la web (subconjunto latino, fuentes variables) --- */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/playfair-display-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url('/fonts/inter-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 /* --- Variables --- */
 :root {
   --color-white:            #FFFFFF;
@@ -1176,7 +1194,8 @@ p  { font-size: 1rem; line-height: 1.75; }
 }
 .footer__social svg { width: 16px; height: 16px; }
 
-.footer__col h5 {
+.footer__col h5,
+.footer__heading {
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.12em;
@@ -2958,4 +2977,83 @@ img.lazy.loaded { opacity: 1; }
 /* H1 de portada más largo (nombre + especialidad): tamaño contenido en móvil */
 @media (max-width: 768px) {
   #hero-heading { font-size: 1.65rem; line-height: 1.25; }
+}
+
+
+/* ============================================
+   AUDITORÍA TÉCNICA NOV 2026
+   ============================================ */
+
+/* Contraste mínimo 4,5:1 */
+.logras__card h3,
+.fase__resultado,
+.encaja__col--si h4 { color: var(--color-azul-oscuro); }
+.encaja__col--no h4 { color: var(--color-texto); }
+.sm-stat__label,
+.sm-hero__content .eyebrow { color: var(--color-azul-gris); }
+.como__cita {
+  color: var(--color-azul-gris);
+  font-style: italic;
+  margin: 0 auto 3rem;
+  max-width: 600px;
+}
+
+/* FAQ: h3 > button, mismo aspecto que antes */
+.faq-heading {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: inherit;
+  margin: 0;
+}
+.faq-question__text { font: inherit; color: inherit; }
+
+/* Pie: WhatsApp con texto visible */
+.footer__whatsapp { display: inline-flex; align-items: center; gap: 0.5rem; }
+.footer__whatsapp .footer__contact-icon { margin-top: 0; }
+
+/* Cómo trabajo: etiqueta de fase solo en móvil */
+.fase__label-mobile { display: none; }
+.como__active-content:not(.is-active) { display: none; }
+
+@media (max-width: 767.98px) {
+  .como__timeline { display: none; }
+  .como__active-content,
+  .como__active-content:not(.is-active) { display: grid; }
+  .como__active-content + .como__active-content .como__active-image { display: none; }
+  .fase__label-mobile {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--color-azul-oscuro);
+    margin-bottom: 0.75rem;
+  }
+  .fase__label-mobile span {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    background: var(--color-azul-gris);
+    color: var(--color-white);
+    display: inline-flex; align-items: center; justify-content: center;
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+  }
+}
+
+/* <picture> no añade caja: las reglas de img siguen igual */
+picture { display: contents; }
+
+/* Logo: WebP ligero; más grande en ordenador */
+.nav__logo-img { height: 42px; width: auto; }
+@media (min-width: 1024px) {
+  .nav__logo-img { height: 60px; }
+}
+
+/* H1 de la portada en ordenador: 3–4 líneas */
+@media (min-width: 1024px) {
+  #hero-heading { font-size: clamp(2.2rem, 3vw, 2.9rem); line-height: 1.2; }
 }

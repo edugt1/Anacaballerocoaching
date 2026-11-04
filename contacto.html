@@ -14,16 +14,23 @@
   <meta property="og:title" content="Contacto — Ana Caballero | Coach Ejecutiva">
   <meta property="og:description" content="Reserva tu sesión de valoración gratuita de 15 minutos. Sin compromiso.">
   <meta property="og:url" content="https://anacaballerocoach.com/contacto">
-  <meta property="og:image" content="https://anacaballerocoach.com/img/ana-sobre-mi.jpg">
+  <meta property="og:image" content="https://anacaballerocoach.com/img/og/contacto.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ana Caballero Laporta en su despacho">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://anacaballerocoach.com/img/og/contacto.jpg">
+  <meta name="twitter:image:alt" content="Ana Caballero Laporta en su despacho">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
 
   <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/playfair-display-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin.woff2" crossorigin>
 
   <!-- CSS -->
   <link rel="stylesheet" href="css/styles.css">
@@ -62,7 +69,7 @@
   <nav class="nav" id="nav" role="navigation" aria-label="Navegación principal">
     <div class="nav__inner">
       <a href="/" class="nav__logo" aria-label="Ana Caballero Coach — inicio">
-        <img src="img/logo-ana-caballero.png" alt="Ana Caballero — Executive Coach" class="nav__logo-img">
+        <img src="/img/logo-ana-caballero.webp" alt="Ana Caballero — Executive Coach" class="nav__logo-img" width="240" height="128">
       </a>
       <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menú">
         <span></span><span></span><span></span>
@@ -204,7 +211,7 @@
         </div>
       </div>
       <div class="footer__col">
-        <h5>Páginas</h5>
+        <p class="footer__heading">Páginas</p>
         <ul>
           <li><a href="/">Inicio</a></li>
           <li><a href="/#como-trabajo">Cómo trabajo</a></li>
@@ -214,7 +221,7 @@
         </ul>
       </div>
       <div class="footer__col">
-        <h5>Contacto</h5>
+        <p class="footer__heading">Contacto</p>
         <div class="footer__contact-item">
           <svg class="footer__contact-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
           <a href="mailto:hola@anacaballerocoach.com">hola@anacaballerocoach.com</a>
@@ -236,9 +243,9 @@
   </footer>
 
   <!-- COOKIE BANNER -->
-  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-labelledby="cookieTitle" aria-describedby="cookieDesc">
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Aviso de cookies" aria-describedby="cookieDesc">
     <div class="cookie-banner__text">
-      <p id="cookieDesc">Usamos cookies técnicas necesarias para el funcionamiento del sitio. Si activas las cookies analíticas nos ayudas a mejorar la web. <a href="/privacidad#cookies">Más información</a></p>
+      <p id="cookieDesc">Usamos cookies técnicas necesarias para el funcionamiento del sitio. Si activas las cookies analíticas nos ayudas a mejorar la web. <a href="/privacidad#cookies">Más información sobre cookies</a></p>
     </div>
     <div class="cookie-banner__actions">
       <button class="btn btn--outline" id="cookieEssential">Solo esenciales</button>

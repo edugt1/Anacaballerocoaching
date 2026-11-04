@@ -71,36 +71,61 @@ document.addEventListener('DOMContentLoaded', function () {
 
   /* ------------------------------------------
      TIMELINE — Cómo trabajo (Fases)
+     Ordenador: pestañas accesibles (flechas, Inicio/Fin).
+     Móvil (< 768 px): las tres fases apiladas, sin pestañas.
   ------------------------------------------ */
-  const fases = document.querySelectorAll('.fase');
-  const faseContents = document.querySelectorAll('.como__active-content');
+  const fases = Array.prototype.slice.call(document.querySelectorAll('.fase'));
+  const faseContents = Array.prototype.slice.call(document.querySelectorAll('.como__active-content'));
+  const faseList = document.querySelector('.como__timeline');
+  const mobileFases = window.matchMedia('(max-width: 767.98px)');
 
-  fases.forEach(function (fase, index) {
-    fase.addEventListener('click', function () {
-      fases.forEach(function (f) {
-        f.classList.remove('active');
-        f.setAttribute('aria-selected', 'false');
-      });
-      faseContents.forEach(function (c) {
-        c.style.display = 'none';
-      });
-
-      fase.classList.add('active');
-      fase.setAttribute('aria-selected', 'true');
-
-      const contentId = fase.getAttribute('aria-controls');
-      const content = document.getElementById(contentId);
-      if (content) content.style.display = 'grid';
+  function selectFase(fase, focus) {
+    fases.forEach(function (f) {
+      const on = f === fase;
+      f.classList.toggle('active', on);
+      f.setAttribute('aria-selected', on ? 'true' : 'false');
+      f.setAttribute('tabindex', on ? '0' : '-1');
+      const panel = document.getElementById(f.getAttribute('aria-controls'));
+      if (panel) panel.classList.toggle('is-active', on);
     });
+    if (focus) fase.focus();
+  }
 
-    // Keyboard support
-    fase.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        fase.click();
+  function applyFaseMode() {
+    const stacked = mobileFases.matches;
+    if (faseList) {
+      if (stacked) faseList.removeAttribute('role'); else faseList.setAttribute('role', 'tablist');
+    }
+    faseContents.forEach(function (c) {
+      if (stacked) {
+        c.removeAttribute('role');
+        c.removeAttribute('aria-labelledby');
+        c.removeAttribute('tabindex');
+      } else {
+        c.setAttribute('role', 'tabpanel');
+        c.setAttribute('aria-labelledby', c.id.replace('fase-content', 'fase-tab'));
+        c.setAttribute('tabindex', '0');
       }
     });
-  });
+  }
+
+  if (fases.length) {
+    fases.forEach(function (fase, index) {
+      fase.addEventListener('click', function () { selectFase(fase, false); });
+      fase.addEventListener('keydown', function (e) {
+        let next = null;
+        if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = fases[(index + 1) % fases.length];
+        else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = fases[(index - 1 + fases.length) % fases.length];
+        else if (e.key === 'Home') next = fases[0];
+        else if (e.key === 'End') next = fases[fases.length - 1];
+        else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selectFase(fase, false); return; }
+        if (next) { e.preventDefault(); selectFase(next, true); }
+      });
+    });
+    applyFaseMode();
+    if (mobileFases.addEventListener) mobileFases.addEventListener('change', applyFaseMode);
+    else if (mobileFases.addListener) mobileFases.addListener(applyFaseMode);
+  }
 
   /* ------------------------------------------
      FAQ — Accordion
@@ -109,7 +134,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   faqQuestions.forEach(function (btn) {
     btn.addEventListener('click', function () {
-      const answer = btn.nextElementSibling;
+      const answer = document.getElementById(btn.getAttribute('aria-controls'));
       const isExpanded = btn.getAttribute('aria-expanded') === 'true';
       const icon = btn.querySelector('.faq-icon');
 
@@ -117,7 +142,8 @@ document.addEventListener('DOMContentLoaded', function () {
       faqQuestions.forEach(function (other) {
         if (other !== btn) {
           other.setAttribute('aria-expanded', 'false');
-          other.nextElementSibling.classList.remove('open');
+          const otherAnswer = document.getElementById(other.getAttribute('aria-controls'));
+          if (otherAnswer) otherAnswer.classList.remove('open');
           const otherIcon = other.querySelector('.faq-icon');
           if (otherIcon) otherIcon.textContent = '+';
         }

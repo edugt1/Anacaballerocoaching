@@ -14,7 +14,10 @@
   <meta property="og:title" content="Ana Caballero Laporta | Coach ejecutiva y de equipos | Madrid y online">
   <meta property="og:description" content="Coach ejecutiva y de equipos en Madrid y online. Acompaño a mandos intermedios, a líderes que aprendieron solos y a profesionales cuya carrera se ha parado.">
   <meta property="og:url" content="https://anacaballerocoach.com/">
-  <meta property="og:image" content="https://anacaballerocoach.com/img/ana-sobre-mi.jpg">
+  <meta property="og:image" content="https://anacaballerocoach.com/img/og/portada.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ana Caballero Laporta, coach ejecutiva, en una oficina con vistas a la ciudad">
   <meta property="og:locale" content="es_ES">
   <meta property="og:site_name" content="Ana Caballero Coach Ejecutiva">
 
@@ -22,7 +25,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Ana Caballero Laporta | Coach ejecutiva y de equipos">
   <meta name="twitter:description" content="Coach ejecutiva y de equipos en Madrid y online. Acompaño a mandos intermedios, a líderes que aprendieron solos y a profesionales cuya carrera se ha parado.">
-  <meta name="twitter:image" content="https://anacaballerocoach.com/img/ana-sobre-mi.jpg">
+  <meta name="twitter:image" content="https://anacaballerocoach.com/img/og/portada.jpg">
+  <meta name="twitter:image:alt" content="Ana Caballero Laporta, coach ejecutiva, en una oficina con vistas a la ciudad">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
@@ -31,9 +35,9 @@
   <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
 
   <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" type="image/webp" imagesrcset="/img/ana-sobre-mi-480.webp 480w, /img/ana-sobre-mi-800.webp 800w, /img/ana-sobre-mi-917.webp 917w" imagesizes="(max-width: 900px) 320px, 460px" fetchpriority="high">
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/playfair-display-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin.woff2" crossorigin>
 
   <!-- CSS -->
   <link rel="stylesheet" href="css/styles.css">
@@ -150,7 +154,7 @@
   <nav class="nav" id="nav" role="navigation" aria-label="Navegación principal">
     <div class="nav__inner">
       <a href="#home" class="nav__logo" aria-label="Ana Caballero Coach — inicio">
-        <img src="img/logo-ana-caballero.png" alt="Ana Caballero — Executive Coach" class="nav__logo-img">
+        <img src="/img/logo-ana-caballero.webp" alt="Ana Caballero — Executive Coach" class="nav__logo-img" width="240" height="128">
       </a>
 
       <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menú">
@@ -183,13 +187,16 @@
 
       <div class="hero__image">
         <div class="hero__img-wrap">
-          <img
-            src="img/ana-sobre-mi.jpg"
+          <picture>
+            <source type="image/webp" srcset="/img/ana-sobre-mi-480.webp 480w, /img/ana-sobre-mi-800.webp 800w, /img/ana-sobre-mi-917.webp 917w" sizes="(max-width: 900px) 320px, 460px">
+            <img
+            src="/img/ana-sobre-mi.jpg"
             alt="Ana Caballero, coach ejecutiva especializada en crecimiento profesional"
-            width="600" height="750"
             loading="eager"
             fetchpriority="high"
-          >
+            width="917" height="853"
+            >
+          </picture>
         </div>
         <div class="hero__badge">+15 años en empresas internacionales</div>
       </div>
@@ -255,14 +262,14 @@
           </div>
         </div>
 
-        <div class="fase" role="tab" aria-selected="false" aria-controls="fase-content-2" id="fase-tab-2" tabindex="0">
+        <div class="fase" role="tab" aria-selected="false" aria-controls="fase-content-2" id="fase-tab-2" tabindex="-1">
           <div class="fase__header">
             <div class="fase__num" aria-hidden="true">02</div>
             <div class="fase__title">Criterio</div>
           </div>
         </div>
 
-        <div class="fase" role="tab" aria-selected="false" aria-controls="fase-content-3" id="fase-tab-3" tabindex="0">
+        <div class="fase" role="tab" aria-selected="false" aria-controls="fase-content-3" id="fase-tab-3" tabindex="-1">
           <div class="fase__header">
             <div class="fase__num" aria-hidden="true">03</div>
             <div class="fase__title">Acción</div>
@@ -272,8 +279,9 @@
       </div>
 
       <!-- Active content panel -->
-      <div class="como__active-content" id="fase-content-1" role="tabpanel" aria-labelledby="fase-tab-1">
+      <div class="como__active-content is-active" id="fase-content-1" role="tabpanel" aria-labelledby="fase-tab-1" tabindex="0">
         <div class="como__active-text">
+          <p class="fase__label-mobile"><span>01</span> Claridad</p>
           <h3>Entender con precisión el punto en el que estás</h3>
           <p class="fase__intro">Antes de actuar, necesitamos entender dónde estás realmente.</p>
           <ul class="fase__list">
@@ -288,17 +296,21 @@
           </div>
         </div>
         <div class="como__active-image">
-          <img
-            src="img/ana-como-trabajo.jpg"
+          <picture>
+            <source type="image/webp" srcset="/img/ana-como-trabajo-480.webp 480w, /img/ana-como-trabajo-800.webp 800w, /img/ana-como-trabajo-1085.webp 1085w" sizes="(max-width: 900px) calc(100vw - 6rem), 340px">
+            <img
+            src="/img/ana-como-trabajo.jpg"
             alt="Ana Caballero en sesión: fase de claridad del Método CRECE™"
             loading="lazy"
             width="1085" height="992"
-          >
+            >
+          </picture>
         </div>
       </div>
 
-      <div class="como__active-content" id="fase-content-2" role="tabpanel" aria-labelledby="fase-tab-2" style="display:none;">
+      <div class="como__active-content" id="fase-content-2" role="tabpanel" aria-labelledby="fase-tab-2" tabindex="0">
         <div class="como__active-text">
+          <p class="fase__label-mobile"><span>02</span> Criterio</p>
           <h3>Trabajar lo que realmente marca la diferencia</h3>
           <p class="fase__intro">No basta con saber qué hacer. Trabajamos lo que influye en cómo decides y actúas.</p>
           <ul class="fase__list">
@@ -312,17 +324,21 @@
           </div>
         </div>
         <div class="como__active-image">
-          <img
-            src="img/ana-como-trabajo.jpg"
+          <picture>
+            <source type="image/webp" srcset="/img/ana-como-trabajo-480.webp 480w, /img/ana-como-trabajo-800.webp 800w, /img/ana-como-trabajo-1085.webp 1085w" sizes="(max-width: 900px) calc(100vw - 6rem), 340px">
+            <img
+            src="/img/ana-como-trabajo.jpg"
             alt="Ana Caballero en sesión: fase de criterio del Método CRECE™"
             loading="lazy"
             width="1085" height="992"
-          >
+            >
+          </picture>
         </div>
       </div>
 
-      <div class="como__active-content" id="fase-content-3" role="tabpanel" aria-labelledby="fase-tab-3" style="display:none;">
+      <div class="como__active-content" id="fase-content-3" role="tabpanel" aria-labelledby="fase-tab-3" tabindex="0">
         <div class="como__active-text">
+          <p class="fase__label-mobile"><span>03</span> Acción</p>
           <h3>Convertir lo trabajado en decisiones concretas</h3>
           <p class="fase__intro">Convertimos lo trabajado en decisiones concretas y compromisos reales, alineados con el profesional que quieres ser.</p>
           <ul class="fase__list">
@@ -336,16 +352,19 @@
           </div>
         </div>
         <div class="como__active-image">
-          <img
-            src="img/ana-como-trabajo.jpg"
+          <picture>
+            <source type="image/webp" srcset="/img/ana-como-trabajo-480.webp 480w, /img/ana-como-trabajo-800.webp 800w, /img/ana-como-trabajo-1085.webp 1085w" sizes="(max-width: 900px) calc(100vw - 6rem), 340px">
+            <img
+            src="/img/ana-como-trabajo.jpg"
             alt="Ana Caballero en sesión: fase de acción del Método CRECE™"
             loading="lazy"
             width="1085" height="992"
-          >
+            >
+          </picture>
         </div>
       </div>
 
-      <p class="text-center" style="color:#888; font-style:italic; margin-bottom:3rem; max-width:600px; margin-left:auto; margin-right:auto;">
+      <p class="text-center como__cita">
         "Este es tu proceso. Y el crecimiento dependerá del nivel de compromiso que estés tú dispuesto/a a asumir."
       </p>
 
@@ -432,7 +451,7 @@
             <li>Probar la metodología antes de un proceso largo.</li>
           </ul>
           <p class="sv-card__incluye">1 sesión · 60–90 min</p>
-          <a href="/sesion-estrategica" class="sv-card__cta">Saber más</a>
+          <a href="/sesion-estrategica" class="sv-card__cta">Saber más<span class="sr-only"> sobre Sesión Estratégica</span></a>
         </div>
 
         <!-- Crecimiento Ejecutivo -->
@@ -446,7 +465,7 @@
             <li>Plan de acción con compromisos reales.</li>
           </ul>
           <p class="sv-card__incluye">8 sesiones · DISC · Método CRECE™ · <span style="white-space:nowrap">3–5 meses</span></p>
-          <a href="/crecimiento-ejecutivo" class="sv-card__cta">Saber más</a>
+          <a href="/crecimiento-ejecutivo" class="sv-card__cta">Saber más<span class="sr-only"> sobre Crecimiento Ejecutivo</span></a>
         </div>
 
         <!-- Consolidación de Liderazgo -->
@@ -461,7 +480,7 @@
             <li>Plan de acción aplicado a tu contexto.</li>
           </ul>
           <p class="sv-card__incluye">8 sesiones · DISC · Método CRECE™ · <span style="white-space:nowrap">3–5 meses</span></p>
-          <a href="/consolidacion-liderazgo" class="sv-card__cta">Saber más</a>
+          <a href="/consolidacion-liderazgo" class="sv-card__cta">Saber más<span class="sr-only"> sobre Consolidación de Liderazgo</span></a>
         </div>
 
         <!-- Programa de Empresas -->
@@ -476,7 +495,7 @@
             <li>Programas de crecimiento para talento con alto potencial</li>
           </ul>
           <p class="sv-card__incluye">A medida · Para empresas, escuelas de negocio, universidades y organizaciones</p>
-          <a href="/formacion-empresas" class="sv-card__cta">Saber más</a>
+          <a href="/formacion-empresas" class="sv-card__cta">Saber más<span class="sr-only"> sobre Formación y Coaching Ejecutivo</span></a>
         </div>
 
       </div>
@@ -498,12 +517,15 @@
       <div class="sobre__inner">
 
         <div class="sobre__image">
-          <img
-            src="img/ana-hero.jpg"
+          <picture>
+            <source type="image/webp" srcset="/img/ana-hero-480.webp 480w, /img/ana-hero-800.webp 800w, /img/ana-hero-908.webp 908w" sizes="(max-width: 900px) 360px, 520px">
+            <img
+            src="/img/ana-hero.jpg"
             alt="Ana Caballero, coach con 15+ años en empresas internacionales"
             loading="lazy"
-            width="560" height="720"
-          >
+            width="908" height="830"
+            >
+          </picture>
         </div>
 
         <div class="sobre__content">
@@ -562,61 +584,73 @@
       <div class="faq__inner">
 
         <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
-            <h3 style="font-family:var(--font-body); font-size:1rem; font-weight:500; color:inherit;">¿Qué resultados puedo esperar?</h3>
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-answer" role="region">
+          <h3 class="faq-heading">
+            <button class="faq-question" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1">
+              <span class="faq-question__text">¿Qué resultados puedo esperar?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a-1" role="region" aria-labelledby="faq-q-1">
             <p>Mayor claridad sobre el siguiente paso, <strong>más seguridad para decidir sin esperar validación externa</strong>, mejora en conversaciones clave y posicionamiento interno más sólido. En liderazgo: <strong>delegación efectiva, gestión de presión y autoridad natural.</strong></p>
           </div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
-            <h3 style="font-family:var(--font-body); font-size:1rem; font-weight:500; color:inherit;">¿Cuánto dura el proceso?</h3>
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-answer" role="region">
+          <h3 class="faq-heading">
+            <button class="faq-question" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2">
+              <span class="faq-question__text">¿Cuánto dura el proceso?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a-2" role="region" aria-labelledby="faq-q-2">
             <p>3 a 5 meses, con sesiones de 60 minutos cada dos o tres semanas — nos adaptamos a tus necesidades. También existe una sesión estratégica puntual de 60–90 minutos para retos concretos.</p>
           </div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
-            <h3 style="font-family:var(--font-body); font-size:1rem; font-weight:500; color:inherit;">¿Las sesiones son online o presenciales?</h3>
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-answer" role="region">
+          <h3 class="faq-heading">
+            <button class="faq-question" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3">
+              <span class="faq-question__text">¿Las sesiones son online o presenciales?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a-3" role="region" aria-labelledby="faq-q-3">
             <p>Principalmente online (videollamada). Es el formato que mejor encaja con la agenda de profesionales con mucha carga de trabajo.</p>
           </div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
-            <h3 style="font-family:var(--font-body); font-size:1rem; font-weight:500; color:inherit;">¿Cuánto cuesta?</h3>
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-answer" role="region">
+          <h3 class="faq-heading">
+            <button class="faq-question" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4">
+              <span class="faq-question__text">¿Cuánto cuesta?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a-4" role="region" aria-labelledby="faq-q-4">
             <p>El precio se comunica en la sesión de valoración, adaptado al programa y al contexto. También existe modalidad patrocinada por empresa, individual o grupal.</p>
           </div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
-            <h3 style="font-family:var(--font-body); font-size:1rem; font-weight:500; color:inherit;">¿Necesito haber hecho coaching antes?</h3>
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-answer" role="region">
+          <h3 class="faq-heading">
+            <button class="faq-question" id="faq-q-5" aria-expanded="false" aria-controls="faq-a-5">
+              <span class="faq-question__text">¿Necesito haber hecho coaching antes?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a-5" role="region" aria-labelledby="faq-q-5">
             <p>No. La mayoría de mis clientes llegan sin experiencia previa. La sesión estratégica es una forma de experimentar el proceso sin compromiso.</p>
           </div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-question" aria-expanded="false">
-            <h3 style="font-family:var(--font-body); font-size:1rem; font-weight:500; color:inherit;">¿Cómo empezamos?</h3>
-            <span class="faq-icon" aria-hidden="true">+</span>
-          </button>
-          <div class="faq-answer" role="region">
+          <h3 class="faq-heading">
+            <button class="faq-question" id="faq-q-6" aria-expanded="false" aria-controls="faq-a-6">
+              <span class="faq-question__text">¿Cómo empezamos?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+          </h3>
+          <div class="faq-answer" id="faq-a-6" role="region" aria-labelledby="faq-q-6">
             <p>Con una sesión de valoración gratuita de 15 minutos. Escucho tu situación, explico el proceso y valoramos juntos si tiene sentido empezar. Sin compromiso.</p>
           </div>
         </div>
@@ -664,7 +698,7 @@
       </div>
 
       <div class="footer__col">
-        <h5>Páginas</h5>
+        <p class="footer__heading">Páginas</p>
         <ul>
           <li><a href="#home">Inicio</a></li>
           <li><a href="#como-trabajo">Cómo trabajo</a></li>
@@ -675,16 +709,17 @@
       </div>
 
       <div class="footer__col">
-        <h5>Contacto</h5>
+        <p class="footer__heading">Contacto</p>
         <div class="footer__contact-item">
           <svg class="footer__contact-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
           <a href="mailto:hola@anacaballerocoach.com">hola@anacaballerocoach.com</a>
         </div>
         <div class="footer__contact-item">
-          <a href="https://wa.me/34630767022" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+          <a href="https://wa.me/34630767022" target="_blank" rel="noopener noreferrer" class="footer__whatsapp">
             <svg class="footer__contact-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
             </svg>
+            <span>WhatsApp</span>
           </a>
         </div>
         <div class="footer__contact-item">
@@ -708,12 +743,12 @@
   <!-- =========================================
        COOKIE BANNER
   ========================================= -->
-  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-labelledby="cookieTitle" aria-describedby="cookieDesc">
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Aviso de cookies" aria-describedby="cookieDesc">
     <div class="cookie-banner__text">
       <p id="cookieDesc">
         Usamos cookies técnicas necesarias para el funcionamiento del sitio.
         Si activas las cookies analíticas nos ayudas a mejorar la web.
-        <a href="/privacidad#cookies">Más información</a>
+        <a href="/privacidad#cookies">Más información sobre cookies</a>
       </p>
     </div>
     <div class="cookie-banner__actions">

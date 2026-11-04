@@ -4,25 +4,29 @@
   <meta charset="UTF-8">
   <meta name="theme-color" content="#3E5A6D">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sobre mí — Ana Caballero, Coach Ejecutiva</title>
+  <title>Sobre Ana Caballero Laporta | Coach ejecutiva y de equipos</title>
   <meta name="description" content="Conoce la historia, la formación y el enfoque de Ana Caballero, coach ejecutiva con más de 15 años en empresas internacionales.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://anacaballerocoach.com/sobre-mi">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Sobre mí — Ana Caballero, Coach Ejecutiva">
+  <meta property="og:title" content="Sobre Ana Caballero Laporta | Coach ejecutiva y de equipos">
   <meta property="og:description" content="Conoce la historia, la formación y el enfoque de Ana Caballero, coach ejecutiva con más de 15 años en empresas internacionales.">
   <meta property="og:url" content="https://anacaballerocoach.com/sobre-mi">
-  <meta property="og:image" content="https://anacaballerocoach.com/img/ana-sobre-mi.jpg">
+  <meta property="og:image" content="https://anacaballerocoach.com/img/og/sobre-mi.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Retrato de Ana Caballero Laporta, coach ejecutiva y de equipos">
   <meta property="og:locale" content="es_ES">
   <meta property="og:site_name" content="Ana Caballero Coach Ejecutiva">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Sobre mí — Ana Caballero, Coach Ejecutiva">
+  <meta name="twitter:title" content="Sobre Ana Caballero Laporta | Coach ejecutiva y de equipos">
   <meta name="twitter:description" content="Coach ejecutiva con más de 15 años en empresas internacionales.">
-  <meta name="twitter:image" content="https://anacaballerocoach.com/img/ana-sobre-mi.jpg">
+  <meta name="twitter:image" content="https://anacaballerocoach.com/img/og/sobre-mi.jpg">
+  <meta name="twitter:image:alt" content="Retrato de Ana Caballero Laporta, coach ejecutiva y de equipos">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
@@ -31,9 +35,9 @@
   <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
 
   <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" type="image/webp" imagesrcset="/img/ana-sobre-mi-480.webp 480w, /img/ana-sobre-mi-800.webp 800w, /img/ana-sobre-mi-917.webp 917w" imagesizes="(max-width: 768px) calc(100vw - 6rem), (max-width: 1200px) 40vw, 520px" fetchpriority="high">
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/playfair-display-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin.woff2" crossorigin>
 
   <!-- CSS -->
   <link rel="stylesheet" href="css/styles.css">
@@ -87,7 +91,7 @@
   <nav class="nav" id="nav" role="navigation" aria-label="Navegación principal">
     <div class="nav__inner">
       <a href="/" class="nav__logo" aria-label="Ana Caballero Coach — inicio">
-        <img src="img/logo-ana-caballero.png" alt="Ana Caballero — Executive Coach" class="nav__logo-img">
+        <img src="/img/logo-ana-caballero.webp" alt="Ana Caballero — Executive Coach" class="nav__logo-img" width="240" height="128">
       </a>
 
       <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menú">
@@ -115,11 +119,16 @@
 
         <!-- Foto real -->
         <div class="sm-hero__image">
-          <img
-            src="img/ana-sobre-mi.jpg"
+          <picture>
+            <source type="image/webp" srcset="/img/ana-sobre-mi-480.webp 480w, /img/ana-sobre-mi-800.webp 800w, /img/ana-sobre-mi-917.webp 917w" sizes="(max-width: 768px) calc(100vw - 6rem), (max-width: 1200px) 40vw, 520px">
+            <img
+            src="/img/ana-sobre-mi.jpg"
             alt="Ana Caballero, coach ejecutiva con más de 15 años en empresas internacionales"
             loading="eager"
-            width="560" height="720">
+            fetchpriority="high"
+            width="917" height="853"
+            >
+          </picture>
         </div>
 
         <!-- Contenido -->
@@ -167,11 +176,15 @@
 
         <!-- Imagen izquierda — foto real, sin clase img-ai -->
         <div class="sm-quien-img">
-          <img
-            src="img/ana-caminando.jpg"
+          <picture>
+            <source type="image/webp" srcset="/img/ana-caminando-480.webp 480w, /img/ana-caminando-800.webp 800w, /img/ana-caminando-1066.webp 1066w" sizes="(max-width: 768px) calc(100vw - 6rem), (max-width: 1200px) 40vw, 520px">
+            <img
+            src="/img/ana-caminando.jpg"
             alt="Ana Caballero, coach ejecutiva con experiencia en entornos corporativos internacionales"
             loading="lazy"
-            width="480" height="600">
+            width="1066" height="992"
+            >
+          </picture>
         </div>
 
         <!-- Texto derecha -->
@@ -254,12 +267,16 @@
 
         <!-- Imagen derecha -->
         <div class="sm-coaching-img">
-          <img
-            src="img/ana-coaching-online.jpg"
+          <picture>
+            <source type="image/webp" srcset="/img/ana-coaching-online-480.webp 480w, /img/ana-coaching-online-800.webp 800w, /img/ana-coaching-online-1085.webp 1085w" sizes="(max-width: 768px) calc(100vw - 6rem), 420px">
+            <img
+            src="/img/ana-coaching-online.jpg"
             class="img-ai"
             alt="Sesión de coaching ejecutivo online"
             loading="lazy"
-            width="420" height="500">
+            width="1085" height="992"
+            >
+          </picture>
         </div>
 
       </div>
@@ -317,7 +334,7 @@
       </div>
 
       <div class="footer__col">
-        <h5>Páginas</h5>
+        <p class="footer__heading">Páginas</p>
         <ul>
           <li><a href="/">Inicio</a></li>
           <li><a href="/#como-trabajo">Cómo trabajo</a></li>
@@ -328,16 +345,17 @@
       </div>
 
       <div class="footer__col">
-        <h5>Contacto</h5>
+        <p class="footer__heading">Contacto</p>
         <div class="footer__contact-item">
           <svg class="footer__contact-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
           <a href="mailto:hola@anacaballerocoach.com">hola@anacaballerocoach.com</a>
         </div>
         <div class="footer__contact-item">
-          <a href="https://wa.me/34630767022" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+          <a href="https://wa.me/34630767022" target="_blank" rel="noopener noreferrer" class="footer__whatsapp">
             <svg class="footer__contact-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
             </svg>
+            <span>WhatsApp</span>
           </a>
         </div>
         <div class="footer__contact-item">
@@ -359,12 +377,12 @@
   </footer>
 
   <!-- Cookie Banner -->
-  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-labelledby="cookieTitle" aria-describedby="cookieDesc">
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Aviso de cookies" aria-describedby="cookieDesc">
     <div class="cookie-banner__text">
       <p id="cookieDesc">
         Usamos cookies técnicas necesarias para el funcionamiento del sitio.
         Si activas las cookies analíticas nos ayudas a mejorar la web.
-        <a href="/privacidad#cookies">Más información</a>
+        <a href="/privacidad#cookies">Más información sobre cookies</a>
       </p>
     </div>
     <div class="cookie-banner__actions">

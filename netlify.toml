@@ -99,3 +99,9 @@
   for = "/js/*"
   [headers.values]
     Cache-Control = "public, max-age=86400"
+
+# Fuentes alojadas en la web: 1 año (los archivos no cambian de nombre sin cambiar de contenido)
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

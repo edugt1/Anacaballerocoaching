@@ -8,9 +8,8 @@
   <meta name="description" content="Aviso legal del sitio web de Ana Caballero, coach ejecutiva. Condiciones de uso.">
   <meta name="robots" content="noindex, follow">
   <link rel="canonical" href="https://anacaballerocoach.com/aviso-legal">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/playfair-display-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin.woff2" crossorigin>
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
   <link rel="stylesheet" href="css/styles.css">
@@ -39,7 +38,7 @@
   <nav class="nav" id="nav" role="navigation" aria-label="Navegación principal">
     <div class="nav__inner">
       <a href="/" class="nav__logo">
-        <img src="img/logo-ana-caballero.png" alt="Ana Caballero — Executive Coach" class="nav__logo-img">
+        <img src="/img/logo-ana-caballero.webp" alt="Ana Caballero — Executive Coach" class="nav__logo-img" width="240" height="128">
       </a>
       <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menú">
         <span></span><span></span><span></span>
@@ -153,9 +152,9 @@
   </footer>
 
   <!-- COOKIE BANNER -->
-  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-describedby="cookieDesc">
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Aviso de cookies" aria-describedby="cookieDesc">
     <div class="cookie-banner__text">
-      <p id="cookieDesc">Usamos cookies técnicas necesarias para el funcionamiento del sitio. <a href="/privacidad#cookies">Más información</a></p>
+      <p id="cookieDesc">Usamos cookies técnicas necesarias para el funcionamiento del sitio. <a href="/privacidad#cookies">Más información sobre cookies</a></p>
     </div>
     <div class="cookie-banner__actions">
       <button class="btn btn--outline" id="cookieEssential">Solo esenciales</button>
