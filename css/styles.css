@@ -3057,3 +3057,20 @@ picture { display: contents; }
 @media (min-width: 1024px) {
   #hero-heading { font-size: clamp(2.2rem, 3vw, 2.9rem); line-height: 1.2; }
 }
+
+/* Contraste (Lighthouse, borrador nov 2026) */
+.testimonio__role { color: var(--color-azul-oscuro); }
+.sv-card__incluye,
+.sv-card__tipo,
+.sv-card--org .sv-card__tipo { color: var(--color-azul-gris); }
+.sv-card--org .sv-card__cta { color: var(--color-azul-gris); border-color: var(--color-azul-gris); }
+.sv-card--org .sv-card__cta:hover { background: var(--color-azul-gris); color: var(--color-white); }
+.sv-microcopy { font-size: 0.78rem; color: var(--color-azul-gris); margin: 0.5rem 0 0; }
+.footer__tagline,
+.footer__desc,
+.footer__col a,
+.footer__contact-item,
+.footer__contact-item a,
+.footer__contact-item span { color: var(--color-credential-bg); }
+.footer__bottom p,
+.footer__bottom-links a { color: var(--color-credential-border); }
