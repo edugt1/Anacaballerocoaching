@@ -3235,3 +3235,6 @@ picture { display: contents; }
   .lp-foto { padding: 2rem 1.5rem 0; }
   .lp-foto + .lp-section { padding-top: 2rem; }
 }
+
+/* Cómo trabajo: segunda línea del subtítulo */
+.section-header .como__subtitle--1 { margin-bottom: 0.75rem; }
