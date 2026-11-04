@@ -114,63 +114,64 @@
   <main>
 
     <!-- CABECERA -->
-    <section class="servicios-page__hero">
-      <div class="container">
-        <span class="eyebrow">Servicios · Sesión 1:1</span>
-        <h1>Sesión Estratégica de Coaching Ejecutivo</h1>
-        <p class="servicios-page__intro">Cuando tienes una decisión profesional encima y necesitas claridad para tomarla — sin ruido y con alguien que entiende el contexto corporativo.</p>
-        <p style="margin-top:1.5rem;">
-          <a href="/contacto" class="btn btn--primary">Reservar sesión</a>
+    <section class="servicios-page__hero lp-hero">
+      <div class="container lp-narrow">
+        <span class="eyebrow">Sesión Estratégica</span>
+        <h1>Tienes una decisión y quieres claridad.</h1>
+        <ul class="lp-chips" role="list" aria-label="Ficha del servicio">
+          <li>1 sesión</li>
+          <li>90 min</li>
+          <li>Online</li>
+        </ul>
+        <p class="lp-hero__cta">
+          <a href="https://calendly.com/anacaballerolaportacoach/15min" class="btn btn--primary btn--lg" target="_blank" rel="noopener noreferrer">Quiero trabajar este reto</a>
         </p>
-        <p style="margin-top:1rem;"><a href="/servicios" class="sobre__link-more">← Ver todos los servicios</a></p>
       </div>
     </section>
 
-    <!-- DETALLE -->
-    <section class="servicios-page__lista section--white">
-      <div class="container">
-        <div class="sp__bloque">
-
-          <div class="sp__bloque-body">
-            <div class="sp__col">
-              <p class="sp__col-label">Para quién</p>
-              <p>Para profesionales que <strong>tienen una decisión encima</strong> y necesitan ordenar sus ideas con alguien que entienda el contexto corporativo.</p>
-              <p>No es una conversación motivacional. Es un espacio de trabajo real: analizamos tu situación, cuestionamos lo que está influyendo en tu forma de verla y <strong>salimos con un siguiente paso claro</strong>.</p>
-            </div>
-            <div class="sp__col">
-              <p class="sp__col-label">Puede ayudarte si…</p>
-              <ul class="sp__list">
-                <li>Necesitas preparar una <strong>conversación clave</strong> (promoción, feedback, negociación salarial o entrevista).</li>
-                <li>Estás en <strong>un momento de transición</strong> y necesitas perspectiva antes de decidir.</li>
-                <li>Tienes una <strong>decisión profesional importante</strong> y necesitas filtrar el ruido.</li>
-                <li>Quieres <strong>probar cómo trabajo</strong> antes de iniciar un proceso más largo.</li>
-              </ul>
-            </div>
-            <div class="sp__col">
-              <p class="sp__col-label">Qué incluye</p>
-              <ul class="sp__list">
-                <li>1 sesión individual de 60–90 min (online)</li>
-                <li>Trabajo directo sobre tu reto real</li>
-                <li>Siguiente paso definido con claridad</li>
-              </ul>
-            </div>
-          </div>
-          <div class="sp__bloque-footer">
-            <a href="/contacto" class="btn btn--primary">Reservar sesión</a>
-            <span class="sp__microcopy sp__microcopy--italic">Es una hora de trabajo conmigo, con escucha activa, con preguntas que no te esperabas y con un compromiso real con tu avance.</span>
-          </div>
-
-        </div>
+    <!-- TE SIRVE SI… -->
+    <section class="section section--perla lp-section" aria-labelledby="sirve-heading">
+      <div class="container lp-narrow">
+        <h2 id="sirve-heading">Te sirve si…</h2>
+        <ul class="lp-reconoces">
+          <li>Necesitas preparar una conversación clave (promoción, feedback, negociación salarial o entrevista).</li>
+          <li>Estás valorando un cambio y necesitas ordenar opciones antes de decidir.</li>
+          <li>Tienes una decisión profesional importante y necesitas verla con claridad.</li>
+          <li>Quieres probar cómo trabajo antes de iniciar un proceso más largo.</li>
+        </ul>
+        <p class="lp-reconoces__cierre">Una sesión de trabajo sobre tu caso concreto: ordenamos la situación, vamos a lo que de verdad está frenando la decisión y sales con el camino despejado.</p>
       </div>
     </section>
 
-    <!-- CTA FINAL -->
-    <section class="cta-final">
+    <!-- FOTO -->
+    <div class="lp-foto">
+      <div class="container lp-narrow">
+        <picture>
+          <source type="image/webp" srcset="/img/ana-sesion-presencial-480.webp 480w, /img/ana-sesion-presencial-800.webp 800w, /img/ana-sesion-presencial-1085.webp 1085w" sizes="(max-width: 640px) calc(100vw - 3rem), 560px">
+          <img src="/img/ana-sesion-presencial.jpg" alt="Ana Caballero sentada en un sillón, sonriendo y escuchando a otra persona durante una sesión de coaching" width="1085" height="992" loading="lazy" decoding="async">
+        </picture>
+      </div>
+    </div>
+
+    <!-- QUÉ TE LLEVAS -->
+    <section class="section section--white lp-section" aria-labelledby="llevas-heading">
+      <div class="container lp-narrow">
+        <h2 id="llevas-heading">Qué te llevas</h2>
+        <ul class="lp-funciona">
+          <li>Tu situación ordenada y tus opciones claras.</li>
+          <li>Una decisión tomada, o un plan concreto para tomarla.</li>
+          <li>Si vienes a preparar una conversación clave, sales con ella preparada: qué decir y cómo.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CIERRE -->
+    <section class="cta-final cta-final--oscuro" aria-labelledby="landing-cta-heading">
       <div class="cta-final__inner">
-        <h2>¿No tienes claro si es lo que necesitas?</h2>
-        <p>Empieza con una sesión de valoración gratuita de 15 minutos y lo vemos juntos, sin compromiso.</p>
-        <a href="https://calendly.com/anacaballerolaportacoach/15min" class="btn btn--white btn--lg" target="_blank" rel="noopener noreferrer">Reserva tu sesión de valoración (15')</a>
-        <p class="cta-final__microcopy">Sin compromiso · Totalmente gratuita</p>
+        <h2 id="landing-cta-heading">90 minutos. Un reto. Una conversación. Un siguiente paso.</h2>
+        <p>Empezamos con una valoración gratuita de 15 minutos.</p>
+        <a href="https://calendly.com/anacaballerolaportacoach/15min" class="btn btn--white btn--lg" target="_blank" rel="noopener noreferrer">¿Hablamos?</a>
+        <p class="cta-final__link"><a href="/servicios">Ver los otros servicios</a></p>
       </div>
     </section>
 
