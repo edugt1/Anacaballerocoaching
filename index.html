@@ -40,7 +40,7 @@
   <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin.woff2" crossorigin>
 
   <!-- CSS -->
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=20261204">
 
   <!-- Google Analytics -->
   <script>
@@ -78,7 +78,7 @@
       {"@type": "EducationalOrganization", "name": "ISDI — MIB"},
       {"@type": "EducationalOrganization", "name": "ESIC — Máster Marketing"}
     ],
-    "knowsAbout": ["Coaching ejecutivo", "Liderazgo", "Desarrollo profesional", "Metodología DISC", "Psicología positiva"]
+    "knowsAbout": ["Coaching ejecutivo", "Liderazgo", "Desarrollo profesional", "Coaching de equipos", "Psicología positiva"]
   }
   </script>
   <script type="application/ld+json">
@@ -120,7 +120,7 @@
       {
         "@type": "Question",
         "name": "¿Cuánto dura el proceso?",
-        "acceptedAnswer": {"@type": "Answer", "text": "3 a 5 meses, con sesiones de 60 a 90 minutos cada dos o tres semanas, según el programa. También existe una sesión estratégica puntual de 90 minutos para retos concretos."}
+        "acceptedAnswer": {"@type": "Answer", "text": "Los programas duran de 3 a 5 meses, con sesiones de 60 minutos cada dos o tres semanas. Para un reto concreto existe también una sesión estratégica puntual de 90 minutos."}
       },
       {
         "@type": "Question",
@@ -250,30 +250,46 @@
     <div class="container">
       <div class="section-header">
         <h2 id="como-heading">Cómo trabajo</h2>
-        <p class="como__subtitle como__subtitle--1">En tres fases: claridad, criterio y acción. Es la base de mis tres métodos: CRECE para tu carrera, LIDERA para tu liderazgo y EQUIPO para equipos.</p>
-        <p class="como__subtitle como__subtitle--2">Trabajo desde el coaching ontológico y la psicología positiva, con herramientas prácticas y seguimiento entre sesiones.</p>
+        <p class="como__subtitle como__subtitle--1">Mi método es una rueda de seis etapas y no hay que empezar por la primera: cada persona entra por donde está. CRECE recorre las etapas de carrera; LIDERA, las de liderazgo.</p>
+        <p class="como__subtitle como__subtitle--2">Cada sesión parte de tu situación real y termina con algo concreto que trabajar hasta la siguiente.</p>
       </div>
 
-      <div class="como__timeline" role="tablist" aria-label="Fases de mi forma de trabajar">
+      <div class="como__timeline como__timeline--rueda" role="tablist" aria-label="Etapas de mi método">
 
         <div class="fase active" role="tab" aria-selected="true" aria-controls="fase-content-1" id="fase-tab-1" tabindex="0">
           <div class="fase__header">
             <div class="fase__num" aria-hidden="true">01</div>
-            <div class="fase__title">Claridad</div>
+            <div class="fase__title">Necesidad de cambio</div>
           </div>
         </div>
-
         <div class="fase" role="tab" aria-selected="false" aria-controls="fase-content-2" id="fase-tab-2" tabindex="-1">
           <div class="fase__header">
             <div class="fase__num" aria-hidden="true">02</div>
-            <div class="fase__title">Criterio</div>
+            <div class="fase__title">Parar y definir dirección</div>
           </div>
         </div>
-
         <div class="fase" role="tab" aria-selected="false" aria-controls="fase-content-3" id="fase-tab-3" tabindex="-1">
           <div class="fase__header">
             <div class="fase__num" aria-hidden="true">03</div>
-            <div class="fase__title">Acción</div>
+            <div class="fase__title">Rumbo</div>
+          </div>
+        </div>
+        <div class="fase" role="tab" aria-selected="false" aria-controls="fase-content-4" id="fase-tab-4" tabindex="-1">
+          <div class="fase__header">
+            <div class="fase__num" aria-hidden="true">04</div>
+            <div class="fase__title">Acompañar el cambio</div>
+          </div>
+        </div>
+        <div class="fase" role="tab" aria-selected="false" aria-controls="fase-content-5" id="fase-tab-5" tabindex="-1">
+          <div class="fase__header">
+            <div class="fase__num" aria-hidden="true">05</div>
+            <div class="fase__title">Empezar a liderar</div>
+          </div>
+        </div>
+        <div class="fase" role="tab" aria-selected="false" aria-controls="fase-content-6" id="fase-tab-6" tabindex="-1">
+          <div class="fase__header">
+            <div class="fase__num" aria-hidden="true">06</div>
+            <div class="fase__title">Liderar mejor</div>
           </div>
         </div>
 
@@ -282,18 +298,12 @@
       <!-- Active content panel -->
       <div class="como__active-content is-active" id="fase-content-1" role="tabpanel" aria-labelledby="fase-tab-1" tabindex="0">
         <div class="como__active-text">
-          <p class="fase__label-mobile"><span>01</span> Claridad</p>
-          <h3>Entender con precisión el punto en el que estás</h3>
-          <p class="fase__intro">Antes de actuar, necesitamos entender dónde estás realmente.</p>
-          <ul class="fase__list">
-            <li>Analizamos tu situación real (promoción, cambio, transición o consolidación).</li>
-            <li>Concretamos tu reto para trabajarlo con claridad y precisión.</li>
-            <li>Diferenciamos hechos de interpretaciones.</li>
-            <li>Definimos con precisión el objetivo del proceso.</li>
-          </ul>
+          <p class="fase__label-mobile"><span>01</span> Necesidad de cambio</p>
+          <h3>Algo ya no encaja</h3>
+          <p class="fase__texto">A veces lo eliges tú y a veces te llega: una promoción, una reestructuración, un jefe nuevo, un cansancio que no se va con unas vacaciones. Aquí ponemos nombre a lo que está pasando.</p>
           <div class="fase__resultado">
-            <strong>Resultado</strong>
-            Una visión clara de tu punto de partida y del objetivo que quieres conseguir.
+            <strong>Te llevas</strong>
+            Sabes qué te está pidiendo tu situación y si es el momento de moverte.
           </div>
         </div>
         <div class="como__active-image">
@@ -301,7 +311,7 @@
             <source type="image/webp" srcset="/img/ana-como-trabajo-480.webp 480w, /img/ana-como-trabajo-800.webp 800w, /img/ana-como-trabajo-1085.webp 1085w" sizes="(max-width: 900px) calc(100vw - 6rem), 340px">
             <img
             src="/img/ana-como-trabajo.jpg"
-            alt="Ana Caballero en sesión: fase de claridad de mi forma de trabajar"
+            alt="Ana Caballero en sesión de coaching"
             loading="lazy"
             width="1085" height="992"
             >
@@ -311,17 +321,12 @@
 
       <div class="como__active-content" id="fase-content-2" role="tabpanel" aria-labelledby="fase-tab-2" tabindex="0">
         <div class="como__active-text">
-          <p class="fase__label-mobile"><span>02</span> Criterio</p>
-          <h3>Trabajar lo que realmente marca la diferencia</h3>
-          <p class="fase__intro">No basta con saber qué hacer. Trabajamos lo que influye en cómo decides y actúas.</p>
-          <ul class="fase__list">
-            <li>Revisamos las creencias e interpretaciones que condicionan cómo decides.</li>
-            <li>Detectamos patrones que frenan tu avance: necesidad de control, evitar conversaciones incómodas, dificultad para delegar, dudar de ti cuando te cuestionan.</li>
-            <li>Definimos desde dónde quieres posicionarte y liderar.</li>
-          </ul>
+          <p class="fase__label-mobile"><span>02</span> Parar y definir dirección</p>
+          <h3>Hacia dónde quieres ir, no hacia dónde deberías</h3>
+          <p class="fase__texto">Entendemos qué te está pasando de verdad y separamos los hechos de lo que te cuentas sobre ellos. Antes de moverte, decides hacia dónde.</p>
           <div class="fase__resultado">
-            <strong>Resultado</strong>
-            Entiendes qué está influyendo en tus decisiones — y eliges cómo actuar desde ahí.
+            <strong>Te llevas</strong>
+            Un objetivo claro para el proceso y un punto de partida honesto.
           </div>
         </div>
         <div class="como__active-image">
@@ -329,7 +334,7 @@
             <source type="image/webp" srcset="/img/ana-como-trabajo-480.webp 480w, /img/ana-como-trabajo-800.webp 800w, /img/ana-como-trabajo-1085.webp 1085w" sizes="(max-width: 900px) calc(100vw - 6rem), 340px">
             <img
             src="/img/ana-como-trabajo.jpg"
-            alt="Ana Caballero en sesión: fase de criterio de mi forma de trabajar"
+            alt="Ana Caballero en sesión de coaching"
             loading="lazy"
             width="1085" height="992"
             >
@@ -339,17 +344,12 @@
 
       <div class="como__active-content" id="fase-content-3" role="tabpanel" aria-labelledby="fase-tab-3" tabindex="0">
         <div class="como__active-text">
-          <p class="fase__label-mobile"><span>03</span> Acción</p>
-          <h3>Convertir lo trabajado en decisiones concretas</h3>
-          <p class="fase__intro">Convertimos lo trabajado en decisiones concretas y compromisos reales, alineados con el profesional que quieres ser.</p>
-          <ul class="fase__list">
-            <li>Diseñamos un plan de acción con pasos concretos para avanzar hacia tu objetivo.</li>
-            <li>Vamos midiendo tu avance para asegurar que el progreso es real.</li>
-            <li>Revisamos y ajustamos según avanzas — el proceso evoluciona contigo.</li>
-          </ul>
+          <p class="fase__label-mobile"><span>03</span> Rumbo</p>
+          <h3>Cómo vas a llegar</h3>
+          <p class="fase__texto">Decidimos el camino: crecer donde estás, ir a otra empresa o reinventarte. Si todavía no puedes decidir, diseñamos una forma de probarlo con poco riesgo.</p>
           <div class="fase__resultado">
-            <strong>Resultado</strong>
-            Un camino claro con compromisos reales— no una lista de deseos.
+            <strong>Te llevas</strong>
+            Un camino elegido y la capacidad de explicar por qué.
           </div>
         </div>
         <div class="como__active-image">
@@ -357,7 +357,76 @@
             <source type="image/webp" srcset="/img/ana-como-trabajo-480.webp 480w, /img/ana-como-trabajo-800.webp 800w, /img/ana-como-trabajo-1085.webp 1085w" sizes="(max-width: 900px) calc(100vw - 6rem), 340px">
             <img
             src="/img/ana-como-trabajo.jpg"
-            alt="Ana Caballero en sesión: fase de acción de mi forma de trabajar"
+            alt="Ana Caballero en sesión de coaching"
+            loading="lazy"
+            width="1085" height="992"
+            >
+          </picture>
+        </div>
+      </div>
+
+      <div class="como__active-content" id="fase-content-4" role="tabpanel" aria-labelledby="fase-tab-4" tabindex="0">
+        <div class="como__active-text">
+          <p class="fase__label-mobile"><span>04</span> Acompañar el cambio</p>
+          <h3>Dar el paso, preparado</h3>
+          <p class="fase__texto">Preparamos lo que hay que preparar y ensayamos las conversaciones antes de tenerlas: con tu jefe, con tu red, en una entrevista.</p>
+          <div class="fase__resultado">
+            <strong>Te llevas</strong>
+            Las decisiones tomadas y las conversaciones hechas, no solo pensadas.
+          </div>
+        </div>
+        <div class="como__active-image">
+          <picture>
+            <source type="image/webp" srcset="/img/ana-como-trabajo-480.webp 480w, /img/ana-como-trabajo-800.webp 800w, /img/ana-como-trabajo-1085.webp 1085w" sizes="(max-width: 900px) calc(100vw - 6rem), 340px">
+            <img
+            src="/img/ana-como-trabajo.jpg"
+            alt="Ana Caballero en sesión de coaching"
+            loading="lazy"
+            width="1085" height="992"
+            >
+          </picture>
+        </div>
+      </div>
+
+      <div class="como__active-content" id="fase-content-5" role="tabpanel" aria-labelledby="fase-tab-5" tabindex="0">
+        <div class="como__active-text">
+          <p class="fase__label-mobile"><span>05</span> Empezar a liderar</p>
+          <h3>De hacer el trabajo a que el equipo lo haga</h3>
+          <p class="fase__texto">Para quien acaba de asumir un equipo o lleva años liderando sin que nadie le enseñara cómo. Trabajamos qué sueltas, qué asumes y cómo te colocas, también frente a quienes antes eran tus iguales.</p>
+          <div class="fase__resultado">
+            <strong>Te llevas</strong>
+            Un rol claro y un plan para los primeros meses, aplicado a tu equipo.
+          </div>
+        </div>
+        <div class="como__active-image">
+          <picture>
+            <source type="image/webp" srcset="/img/ana-como-trabajo-480.webp 480w, /img/ana-como-trabajo-800.webp 800w, /img/ana-como-trabajo-1085.webp 1085w" sizes="(max-width: 900px) calc(100vw - 6rem), 340px">
+            <img
+            src="/img/ana-como-trabajo.jpg"
+            alt="Ana Caballero en sesión de coaching"
+            loading="lazy"
+            width="1085" height="992"
+            >
+          </picture>
+        </div>
+      </div>
+
+      <div class="como__active-content" id="fase-content-6" role="tabpanel" aria-labelledby="fase-tab-6" tabindex="0">
+        <div class="como__active-text">
+          <p class="fase__label-mobile"><span>06</span> Liderar mejor</p>
+          <h3>Liderar sin pasarte el día apagando fuegos</h3>
+          <p class="fase__texto">Delegar sin soltar ni controlar, dar feedback, tener las conversaciones pendientes y gestionar hacia arriba sin subirlo todo a dirección.</p>
+          <div class="fase__resultado">
+            <strong>Te llevas</strong>
+            Una forma de liderar que puedes sostener sin desgastarte.
+          </div>
+        </div>
+        <div class="como__active-image">
+          <picture>
+            <source type="image/webp" srcset="/img/ana-como-trabajo-480.webp 480w, /img/ana-como-trabajo-800.webp 800w, /img/ana-como-trabajo-1085.webp 1085w" sizes="(max-width: 900px) calc(100vw - 6rem), 340px">
+            <img
+            src="/img/ana-como-trabajo.jpg"
+            alt="Ana Caballero en sesión de coaching"
             loading="lazy"
             width="1085" height="992"
             >
@@ -486,16 +555,16 @@
 
         <!-- Coaching y formación para empresas -->
         <div class="sv-card sv-card--org">
-          <h3 class="sv-card__title">Quiero desarrollar a las personas de mi organización</h3>
-          <p class="sv-card__servicio">Coaching y formación para empresas</p>
-          <p class="sv-card__frase">Procesos individuales y grupales para momentos clave.</p>
+          <h3 class="sv-card__title">Quiero que mi equipo o mis mandos funcionen mejor</h3>
+          <p class="sv-card__servicio">Para empresas</p>
+          <p class="sv-card__frase">Equipos que deciden juntos. Mandos que lideran sin subirlo todo a dirección.</p>
           <ul class="sv-card__list">
-            <li>Coaching ejecutivo para transiciones</li>
-            <li>Talleres y charlas sobre liderazgo</li>
-            <li>Programas de crecimiento para talento</li>
+            <li>Diagnóstico y jornadas de equipo</li>
+            <li>Programas para equipos y para mandos</li>
+            <li>Coaching patrocinado para personas clave</li>
           </ul>
           <p class="sv-card__incluye">A medida · empresas, escuelas de negocio y universidades</p>
-          <a href="/formacion-empresas" class="sv-card__cta">Ver la propuesta para empresas</a>
+          <a href="/formacion-empresas" class="sv-card__cta">Ver cómo trabajo con empresas</a>
         </div>
 
       </div>
@@ -560,7 +629,6 @@
           <div class="sobre__credentials" role="list" aria-label="Formación y certificaciones">
             <span class="credential-tag" role="listitem">Coach Ejecutiva EEC</span>
             <span class="credential-tag" role="listitem">Psicología Positiva IEPP</span>
-            <span class="credential-tag" role="listitem">Metodología DISC</span>
             <span class="credential-tag" role="listitem">MIB ISDI</span>
             <span class="credential-tag" role="listitem">Máster Marketing ESIC</span>
           </div>
@@ -603,7 +671,7 @@
             </button>
           </h3>
           <div class="faq-answer" id="faq-a-2" role="region" aria-labelledby="faq-q-2">
-            <p>3 a 5 meses, con sesiones de 60 a 90 minutos cada dos o tres semanas, según el programa. También existe una sesión estratégica puntual de 90 minutos para retos concretos.</p>
+            <p>Los programas duran de 3 a 5 meses, con sesiones de 60 minutos cada dos o tres semanas. Para un reto concreto existe también una sesión estratégica puntual de 90 minutos.</p>
           </div>
         </div>
 
