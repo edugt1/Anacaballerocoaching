@@ -3337,3 +3337,31 @@ picture { display: contents; }
   .emp-patas, .emp-talleres { grid-template-columns: 1fr; }
   .emp-productos { grid-template-columns: 1fr; }
 }
+
+/* Empresas v3: beneficios */
+.emp-beneficios {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+.emp-beneficio {
+  background: var(--color-white);
+  border: 1px solid var(--color-credential-border);
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+.emp-beneficio__num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  background: var(--color-azul-gris);
+  color: var(--color-white);
+  font-size: 0.85rem; font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+.emp-beneficio h3 { font-size: 1.1rem; color: var(--color-azul-oscuro); margin: 0 0 0.4rem; }
+.emp-beneficio p { margin: 0; font-size: 0.92rem; line-height: 1.55; color: var(--color-texto); }
+.emp-producto__intro { font-style: italic; color: var(--color-azul-gris); margin: -0.5rem 0 1rem; font-size: 0.95rem; }
+.emp-situaciones li { font-weight: 400; color: var(--color-texto); }
+@media (max-width: 900px) { .emp-beneficios { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .emp-beneficios { grid-template-columns: 1fr; } }
